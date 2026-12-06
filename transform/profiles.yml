@@ -1,0 +1,10 @@
+transform:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/warehouse.duckdb
+      threads: 4
+      settings:
+        memory_limit: 2GB
+        temp_directory: ../data/.duckdb_tmp
